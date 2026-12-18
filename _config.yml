@@ -1,0 +1,6 @@
+# Only publish the redirects so old asset URLs also reach 404.html.
+theme: null
+exclude:
+  - assets
+  - data
+  - evaluation
